@@ -1,0 +1,8 @@
+{
+  "name": "Grand AI",
+  "description": "Grand AI is the most powerful AI assistant, acting as a search engine with text, voice, camera, and file inputs. It can generate text and images, engage in live conversations, and is grounded in real-time web information.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
